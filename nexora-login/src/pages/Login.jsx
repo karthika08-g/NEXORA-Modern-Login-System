@@ -54,7 +54,6 @@ function Login() {
 
   return (
     <div className="nexora-page">
-
       <div className="glow glow-one"></div>
       <div className="glow glow-two"></div>
       <div className="glow glow-three"></div>
@@ -64,11 +63,12 @@ function Login() {
           <span className="brand-icon">N</span>
           NEXORA
         </div>
-        <span className="nav-text">Your next chapter starts here.</span>
+        <span className="nav-text">
+          Your next chapter starts here.
+        </span>
       </nav>
 
       <main className="main-content">
-
         <section className="hero-section">
           <div className="hero-tag">
             <span className="live-dot"></span>
@@ -101,7 +101,6 @@ function Login() {
         </section>
 
         <section className="login-card">
-
           <div className="card-top">
             <span className="welcome-label">WELCOME BACK</span>
             <div className="secure-icon">✦</div>
@@ -114,7 +113,6 @@ function Login() {
           </p>
 
           <form onSubmit={handleLogin}>
-
             <label>Email address</label>
 
             <div className="input-group">
@@ -131,7 +129,6 @@ function Login() {
 
             <div className="input-group">
               <span className="input-icon">⌑</span>
-
               <input
                 type={showPassword ? "text" : "password"}
                 placeholder="Enter your password"
@@ -162,8 +159,13 @@ function Login() {
               {loading ? "Signing in..." : "Sign in"}
               <span>→</span>
             </button>
-
           </form>
+
+          <div className="demo-credentials">
+            <p>DEMO LOGIN CREDENTIALS</p>
+            <span>Email: admin@gmail.com</span>
+            <span>Password: 123456</span>
+          </div>
 
           <div className="card-footer">
             <span className="footer-line"></span>
@@ -174,7 +176,6 @@ function Login() {
           <p className="copyright">
             © 2026 NEXORA. All rights reserved.
           </p>
-
         </section>
       </main>
     </div>

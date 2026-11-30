@@ -481,3 +481,25 @@ body {
     scroll-behavior: auto !important;
   }
 }
+
+.demo-credentials {
+  margin-top: 18px;
+  padding: 13px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.06);
+  color: white;
+  font-size: 12px;
+  text-align: center;
+}
+
+.demo-credentials p {
+  margin: 0 0 4px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  color: #a78bfa;
+}
